@@ -12,6 +12,7 @@
 | 3 | Faculty Coordinator | Monitor student participation. |
 | 4 | Event Organizer | Organize and manage events. |
 | 5 | Sports Coordinator | Manage sports activities. |
+| 6 | dance cordinator | manage dance activites|
 
 ## 2. User Story Creation
 
