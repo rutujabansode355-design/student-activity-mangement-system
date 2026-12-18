@@ -37,5 +37,5 @@ CS-371 Agile Practical
 9. As an administrator, I want to generate reports, so that I can check participation.
 
 10. As a sports coordinator, I want to manage sports events, so that students can participate in competitions.
-11. app
+11. 
 12. 
