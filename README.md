@@ -1,7 +1,4 @@
 # student-activity-mangement-system
-student activity mangement system
-CS-371 Agile Practical
-
 ## Student Activity Management System
 
 ### Set A
