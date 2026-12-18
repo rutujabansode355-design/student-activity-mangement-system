@@ -37,3 +37,53 @@
 10. As a sports coordinator, I want to manage sports events, so that students can participate in competitions.
 11. 
 12. 
+ SET B
+
+## 1. Acceptance Criteria
+
+### User Story 1: Student Registration
+- Given: Student is on the registration page.
+- When: Student enters valid details.
+- Then: Student account should be created.
+
+### User Story 2: Login
+- Given: Student has a registered account.
+- When: Student enters correct username and password.
+- Then: Student should successfully login.
+
+### User Story 3: View Events
+- Given: Student is logged into the system.
+- When: Student opens the events page.
+- Then: Upcoming events should be displayed.
+
+### User Story 4: Event Registration
+- Given: Student is viewing an event.
+- When: Student clicks the register button.
+- Then: Student should be registered for the event.
+
+### User Story 5: Manage Events
+- Given: Administrator is logged in.
+- When: Administrator creates a new event.
+- Then: Event details should be saved.
+
+### User Story 6: Generate Reports
+- Given: Administrator is logged in.
+- When: Administrator requests a report.
+- Then: Participation report should be generated.
+
+## 2. Definition of Ready (DoR)
+
+1. User story is clearly defined.
+2. Requirements are understood.
+3. Acceptance criteria are written.
+4. Tasks are estimated.
+5. Required resources are available.
+
+## 3. Definition of Done (DoD)
+
+1. All requirements are completed.
+2. Code is implemented.
+3. Testing is completed.
+4. No major errors are found.
+5. Documentation is updated.
+6. Work is reviewed and approved.
